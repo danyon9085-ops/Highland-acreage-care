@@ -427,6 +427,7 @@ footer b{color:#F1F4EE}
       <h2>Tell us about your block</h2>
       <p>We reply within one business day. Or call <b>0420 810 676</b>.</p>
       <form id="qf" novalidate>
+        <input type="hidden" name="_subject" value="New quote request from the Highland Acreage Care website">
         <div class="f"><label for="q-name">Name</label><input id="q-name" name="name" autocomplete="name" required></div>
         <div class="f"><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" required></div>
         <div class="f full"><label for="q-address">Property address</label><input id="q-address" name="address" autocomplete="street-address" required></div>
@@ -501,7 +502,7 @@ footer b{color:#F1F4EE}
 })();
 
 /* Quote form. Set FORM_ENDPOINT to a Formspree (or similar) URL once the site is hosted. */
-const FORM_ENDPOINT='';
+const FORM_ENDPOINT='https://formspree.io/f/xeagyylv';
 document.getElementById('qf').addEventListener('submit',async e=>{
   e.preventDefault();
   const f=e.target, done=document.getElementById('q-done');
